@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local MySQL credentials and environment files
+.env
+.env.*
+*.cnf
+my.ini
+
+# Temporary and editor files
+*.tmp
+*.bak
+*.log
+~$*
+.vscode/
+.idea/
+__pycache__/
+
+# Raw dataset (download from Kaggle into data/raw/)
+data/raw/*.csv
